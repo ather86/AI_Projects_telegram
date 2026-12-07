@@ -639,7 +639,7 @@
   },
   "267:266": {
     "inputs": {
-      "value": "Create a realistic animated talking-head video using the provided reference image while preserving strong facial identity and the same face, hairstyle, beard, and overall appearance. The subject is seated in a modern office environment with a stable background and a static camera. natural conversational movement with subtle head motion, blinking, and clear speech-driven facial animation with accurate lip sync and natural jaw movement. Use a mature \n\nIndian English male voice with a calm professional tone and steady pacing.\nAudio Dialogue the charcter says in indian english accent : “Over the years I’ve read many books, but some of the most impactful ones for me come from the category of personal development. Books that shape how we think, learn, and grow. My number three pick is Mindset by Carol Dweck.\" "
+      "value": "Create a realistic animated talking-head video using the provided reference image while preserving strong facial identity. The subject speaks naturally with clear Indian English accent and steady pacing. Natural conversational movement with subtle head motion, blinking, realistic lip sync. Narration (not singing, pure speech):"
     },
     "class_type": "PrimitiveStringMultiline",
     "_meta": {
