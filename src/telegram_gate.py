@@ -102,8 +102,8 @@ COMFY_OUTPUT_PATH = _to_abs_path(os.getenv("COMFY_OUTPUT_PATH", ""), os.path.joi
 TOPICS_JSON_PATH = _to_abs_path(os.getenv("TOPICS_JSON_PATH", "config/topics.json"), os.path.join(ROOT_DIR, "config", "topics.json"))
 PERFORMANCE_DB_PATH = _to_abs_path(os.getenv("PERFORMANCE_DB_PATH", "output/performance.db"), os.path.join(ROOT_DIR, "output", "performance.db"))
 
-I2V_WORKFLOW_FILE = os.getenv("I2V_WORKFLOW_FILE", "video_ltx2_3_i2v.json").strip() or "video_ltx2_3_i2v.json"
-BATCH_WORKFLOW_FILE = os.getenv("BATCH_WORKFLOW_FILE", "video_ltx2_3_t2v_new.json").strip() or "video_ltx2_3_t2v_new.json"
+I2V_WORKFLOW_FILE = os.getenv("I2V_WORKFLOW_FILE", "video_ltx2_5_i2v.json").strip() or "video_ltx2_5_i2v.json"
+BATCH_WORKFLOW_FILE = os.getenv("BATCH_WORKFLOW_FILE", "video_ltx2_5_t2v_batch.json").strip() or "video_ltx2_5_t2v_batch.json"
 AMBIENT_NEUTRAL_SEED_NAME = os.getenv("AMBIENT_NEUTRAL_SEED_NAME", "ambient_neutral_seed.png").strip() or "ambient_neutral_seed.png"
 BATCH_ALLOW_CUSTOM_SEED = os.getenv("BATCH_ALLOW_CUSTOM_SEED", "false").strip().lower() in {"1", "true", "yes", "on"}
 BATCH_SEED_IMAGE = os.getenv("BATCH_SEED_IMAGE", "").strip()
